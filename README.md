@@ -4,6 +4,6 @@ A realistic driving simulator that runs in your browser. Pick from hundreds of r
 
 **Play the test build:** https://exclusive2knight.github.io/Mission-Strata/
 
-This is a test build of the upcoming relaunch, so expect unfinished parts. Its saves are kept separate from the live game's. The live game is at https://exclusive2knight.github.io/Strata-Test-Drive/
+This is a test build of the upcoming relaunch, so expect unfinished parts.
 
 Copyright (c) 2026 Exclusive2knight. All rights reserved. This is not open source: copying, modifying or re-hosting the game is not permitted. See `LICENSE`.
